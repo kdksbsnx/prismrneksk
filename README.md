@@ -53,3 +53,5 @@ npx prisma dev
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=KJGX66F/prisma-fileshare&type=Date)](https://star-history.com/#KJGX66F/prisma-fileshare&Date)
+## 相关项目
+我的个人主页/面板项目部署在 [eyecon.cyou](https://eyecon.cyou)
